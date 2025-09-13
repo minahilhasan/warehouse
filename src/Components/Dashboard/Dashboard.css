@@ -1,0 +1,81 @@
+.dashboardcontainer{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 80px;
+}
+
+.totalcontainer{
+    width:225px;
+    height:210px;
+    margin-top:70px;
+    background-color:rgba(165, 155, 155, 1);
+    padding:20px;
+    border-radius:5px;
+    margin-left:90px;
+    box-shadow: 10px 10px 5px rgba(0,0,0,0.3);
+}
+
+#number{
+    font-size:48px;
+     text-align:right;
+    font-weight:bold;
+}
+
+#label{
+    text-align:right;
+    font-size:24px;
+}
+
+#h-list{
+    margin-left:120px;
+    margin-top:100px;
+}
+
+.scrollable-table-container {
+  max-height: 150px;
+  overflow-y: auto;
+  border-radius: 5px;
+  width: 200px;
+  margin-left: 100px;
+}
+
+.sku-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: solid 1px black;
+}
+
+.sku-table th,.sku-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #7e7b7bff;
+}
+
+.sku-table thead th, .log-table thead th {
+  position: sticky;
+  top: 0;
+  background-color: #737374ff;
+  z-index: 1;
+}
+
+ .log-table thead th{
+  padding:10px;
+ }
+
+
+#h-log-list{
+    margin-left: 650px;
+    margin-top:-180px;
+} 
+
+.scrollable-table-container-log {
+  max-height: 150px;
+  overflow-y: auto;
+  border-radius: 5px;
+  width: 600px;
+  margin-left: 600px;
+}
+
+ .log-table th, .log-table td{
+    text-align:center;
+ }

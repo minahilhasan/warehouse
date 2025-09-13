@@ -1,0 +1,30 @@
+.loginform {
+  background-image: url('./background.jpg');
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat;
+  width:50%;
+  border-radius:20px;
+  margin-top:80px;
+  color:black;
+}
+
+.btn{
+  background-color:rgba(112, 156, 112, 1);
+  border:none;
+}
+
+.btn:hover{
+  background-color:rgba(71, 106, 71, 1);
+}
+
+input{
+    border-radius:10px;
+}
+
+.logo{
+    position:absolute;
+    margin-left:-40px;
+    margin-top:10px;
+}
+
